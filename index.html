@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dash It! - Space Adventure</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- WELCOME PAGE - UNCHANGED -->
+    <div class="page active" id="page1">
+
+        <div class="welcome-card">
+
+            <div class="decoration">⭐ 🎈 🌈</div>
+
+            <h1>Dash It!</h1>
+
+            <h2>Let's Play!</h2>
+
+            <p>Collect the blue balls and score BIG!</p>
+
+            <div class="ball-demo">
+                <span class="red-ball"></span>
+                <span class="blue-ball"></span>
+            </div>
+
+            <p class="instructions">
+                Use your arrow keys to move the red ball.
+                Touch the blue balls to collect points!
+            </p>
+
+            <button onclick="goToPage(2)">Let's Go! 🚀</button>
+
+            <div class="decoration bottom-decoration">
+                🍭 🦋 🌸
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SPACE GAME PAGE -->
+    <div class="page" id="page2">
+
+        <div class="game-container">
+
+            <div class="game-heading">
+                <h1>🚀 SPACE ADVENTURE</h1>
+                <p>Collect the glowing blue stars!</p>
+            </div>
+
+            <!-- Game Statistics -->
+            <div id="gameStats">
+
+                <div class="stat-box">
+                    <span>⭐ SCORE</span>
+                    <strong id="score">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>💙 COLLECTED</span>
+                    <strong id="hits">0</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>⏰ TIME</span>
+                    <strong id="time">60</strong>
+                </div>
+
+                <div class="stat-box">
+                    <span>🏆 BEST</span>
+                    <strong id="highScore">0</strong>
+                </div>
+
+            </div>
+
+            <!-- Game Controls -->
+            <div class="game-controls">
+
+                <button id="soundBtn" onclick="toggleSound()">
+                    🔊 Sound ON
+                </button>
+
+                <button id="pauseBtn" onclick="togglePause()">
+                    ⏸ Pause
+                </button>
+
+            </div>
+
+            <!-- Game Canvas -->
+            <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+            <p class="controls">
+                ⬅️ ➡️ ⬆️ ⬇️ Use Arrow Keys to Move
+            </p>
+
+            <!-- Pause Screen -->
+            <div id="pauseMessage">
+
+                <div class="popup-card">
+                    <h2>⏸ Game Paused</h2>
+                    <p>Take a little space break!</p>
+
+                    <button onclick="togglePause()">
+                        ▶ Resume
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Game Over Screen -->
+            <div id="gameOverMessage">
+
+                <div class="popup-card">
+
+                    <h2>🎉 Mission Complete!</h2>
+
+                    <p>Your Final Score</p>
+
+                    <h1 id="finalScore">0</h1>
+
+                    <p id="resultMessage">
+                        Great job, Space Explorer!
+                    </p>
+
+                    <button id="restartBtn" onclick="restartGame()">
+                        🚀 Play Again
+                    </button>
+
+                    <button id="quitBtn" onclick="goToPage(1)">
+                        🏠 Home
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
